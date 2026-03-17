@@ -10,7 +10,7 @@ namespace libreria.modelo
     public class Biblioteca
     {
         [Key] public int Id { get; set; }
-        public String Nombre_Biblioteca { get; set; }
-        public String Direccion {  get; set; }
+        public string Nombre_Biblioteca { get; set; }
+        public string Direccion {  get; set; }
     }
 }
